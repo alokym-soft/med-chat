@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MedClinic — Медичний центр</title>
+    
+    <!-- Prevent indexing by search engines -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="googlebot" content="noindex, nofollow">
+    
+    <!-- Favicon placeholder -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏥</text></svg>">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Mock Landing Page Background -->
+    <div class="landing-page">
+        <header class="header">
+            <div class="container">
+                <div class="logo">MedClinic</div>
+                <nav class="nav">
+                    <a href="#services">Послуги</a>
+                    <a href="#doctors">Лікарі</a>
+                    <a href="#contact">Контакти</a>
+                </nav>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="container">
+                <h1>Сучасний медичний центр у серці міста</h1>
+                <p>Діагностика, хірургія, реабілітація. Досвідчені лікарі та новітнє обладнання.</p>
+                <button class="cta-button">Записатися на консультацію</button>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <div class="container">
+                <h2>Наші напрямки</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🩺</div>
+                        <h3>Алгологія</h3>
+                        <p>Лікування хронічного болю. Сучасні методи діагностики та терапії.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🧠</div>
+                        <h3>Нейрохірургія</h3>
+                        <p>Операції на хребті та головному мозку. Мікрохірургічні методики.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">💪</div>
+                        <h3>Реабілітація</h3>
+                        <p>Відновлення після травм та операцій. Індивідуальні програми.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="doctors" id="doctors">
+            <div class="container">
+                <h2>Наші лікарі</h2>
+                <div class="doctors-grid">
+                    <div class="doctor-card">
+                        <div class="doctor-avatar">ЄО</div>
+                        <h3>Єрошкін Олексій Андрійович</h3>
+                        <p class="doctor-spec">Нейрохірург</p>
+                        <p class="doctor-exp">22 роки досвіду</p>
+                    </div>
+                    <div class="doctor-card">
+                        <div class="doctor-avatar">МВ</div>
+                        <h3>Мішкур Валентин Іванович</h3>
+                        <p class="doctor-spec">Вертебролог, реабілітолог</p>
+                        <p class="doctor-exp">25 років досвіду</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2026 MedClinic. Медичний центр.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <!-- Chat Launcher Button -->
+        <button class="chat-launcher" id="chatLauncher">
+            <svg class="chat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <svg class="close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+
+        <!-- Chat Panel -->
+        <div class="chat-panel" id="chatPanel">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="assistant-avatar">🏥</div>
+                    <div>
+                        <div class="assistant-name">Помічник MedClinic</div>
+                        <div class="assistant-status">онлайн</div>
+                    </div>
+                </div>
+                <button class="minimize-button" id="minimizeButton">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <!-- Messages will be inserted here -->
+            </div>
+
+            <div class="chat-input-container" id="chatInputContainer">
+                <input 
+                    type="text" 
+                    class="chat-input" 
+                    id="chatInput" 
+                    placeholder="Введіть повідомлення..."
+                    autocomplete="off"
+                />
+                <button class="send-button" id="sendButton">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
